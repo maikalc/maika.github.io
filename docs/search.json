@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Băng Băng Phạm",
+    "section": "",
+    "text": "Welcome to Băng Băng’s website!"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Băng Băng Phạm",
+    "section": "Skills",
+    "text": "Skills\n\nR Programming, Python.\nData Visualization, PowerBI.\nProblem Solving."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Băng Băng Phạm",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Colorado Denver (2028)"
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "My parents were photographers, so I grew up surrounded by cameras, photos, and videos. During my teenage years, I started living on my own and only saw my family once a week or once a month, depending on the time of year. Those experiences made me love photography even more because taking photos allows me to preserve precious moments in my life."
+  },
+  {
+    "objectID": "hobbies.html#photography",
+    "href": "hobbies.html#photography",
+    "title": "Hobbies",
+    "section": "",
+    "text": "My parents were photographers, so I grew up surrounded by cameras, photos, and videos. During my teenage years, I started living on my own and only saw my family once a week or once a month, depending on the time of year. Those experiences made me love photography even more because taking photos allows me to preserve precious moments in my life."
+  },
+  {
+    "objectID": "hobbies.html#traveling",
+    "href": "hobbies.html#traveling",
+    "title": "Hobbies",
+    "section": "Traveling",
+    "text": "Traveling\nI love traveling, especially because of my passion for photography. Traveling allows me to explore different cultures, meet people from diverse backgrounds, and discover beautiful scenery. Through my camera, I can capture the unique beauty of every place I visit."
+  },
+  {
+    "objectID": "hobbies.html#reading",
+    "href": "hobbies.html#reading",
+    "title": "Hobbies",
+    "section": "Reading",
+    "text": "Reading\nReading introduces me to worlds I have never imagined. Because I live far away from home, reading sometimes helps me feel less lonely. Just like traveling, reading takes me to places I have never been and allows me to experience life from different perspectives."
+  }
+]
